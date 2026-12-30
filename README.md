@@ -1,8 +1,8 @@
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:00ff9c&text=YOUR%20NAME&fontColor=00ff9c&fontSize=60&animation=fadeIn&desc=Network%20%E2%80%A2%20Security%20%E2%80%A2%20UTM&descAlignY=75" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=venom&height=220&color=0:000000,100:00ff9c&text=Husam%20Qasem&fontColor=00ff9c&fontSize=60&animation=fadeIn&desc=Network%20%E2%80%A2%20Security%20%E2%80%A2%20UTM&descAlignY=75" />
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami;Computer+Network+%26+Security+Student;Learning+to+defend+what+connects+us;Access+Granted+%E2%9C%94" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=2800&pause=900&color=00FF9C&center=true&vCenter=true&width=600&lines=%24+whoami;Husam+Qasem;Computer+Network+%26+Security+Student;Access+Granted+%E2%9C%94" />
 
 <img src="https://komarev.com/ghpvc/?username=USERNAME&label=PACKETS+RECEIVED&color=00b36b&style=for-the-badge" />
 
@@ -11,7 +11,7 @@
 ## 🖥️ `root@utm:~# cat identity.yml`
 
 ```yaml
-name        : Husam qasem
+name        : Husam Qasem
 role        : Computer Network & Security Student
 university  : Universiti Teknologi Malaysia (UTM)
 semester    : 1
